@@ -5,9 +5,11 @@
   <img src="assets/moto-g45-5g.png" alt="Motorola Moto G45 5G (fogos)" width="420" />
 </p>
 
-🌐 **Bahasa Indonesia** | <a href="#-english">**Bahasa Inggris**</a>
+🌐 <a href="#id-top"><strong>Bahasa Indonesia</strong></a> | <a href="#en-section"><strong>Bahasa Inggris</strong></a>
 
 ---
+
+<div id="id-top"></div>
 
 Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Motorola Moto G45 5G (`fogos`)** pada kernel **Linux `5.4.302`**.
 
@@ -42,8 +44,10 @@ Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Mo
 
 ---
 
-<details id="-english">
-<summary><strong>🌐 Bahasa Inggris / English (Klik untuk membuka / Click to expand)</strong></summary>
+<div id="en-section"></div>
+
+<details open>
+<summary><strong>🌐 Bahasa Inggris / English</strong></summary>
 
 A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)** for **Motorola Moto G45 5G (`fogos`)** on **Linux `5.4.302`**.
 
