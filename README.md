@@ -5,11 +5,9 @@
   <img src="assets/moto-g45-5g.png" alt="Motorola Moto G45 5G (fogos)" width="420" />
 </p>
 
-🌐 [**Bahasa Indonesia**](#-bahasa-indonesia) | [**English**](#-english)
+🌐 **Bahasa Indonesia** | <a href="#-english">**Bahasa Inggris**</a>
 
 ---
-
-## 🇮🇩 Bahasa Indonesia
 
 Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Motorola Moto G45 5G (`fogos`)** pada kernel **Linux `5.4.302`**.
 
@@ -44,7 +42,8 @@ Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Mo
 
 ---
 
-## 🇬🇧 English
+<details id="-english">
+<summary><strong>🌐 Bahasa Inggris / English (Klik untuk membuka / Click to expand)</strong></summary>
 
 A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)** for **Motorola Moto G45 5G (`fogos`)** on **Linux `5.4.302`**.
 
@@ -76,3 +75,5 @@ A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)**
 - **Back Up First:** Always back up critical partitions (`boot`, `dtbo`, `vendor_boot`, and important user data) before flashing or testing.
 - **Do With Your Own Risk (*DWYOR*):** Neither the maintainer nor the upstream source creator is responsible for bricked devices, data loss, or system issues resulting from testing or usage.
 - **If You Want to Help Test / Contribute:** Provide clear details (build/commit info, ROM tested, reproduction steps, and `dmesg`/`logcat` logs when reporting issues) so problems can be diagnosed accurately.
+
+</details>
