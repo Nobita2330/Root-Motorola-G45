@@ -43,9 +43,6 @@ Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Mo
 
 <div id="en-section"></div>
 
-<details open>
-<summary><strong>🌐 Bahasa Inggris / English</strong></summary>
-
 A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)** for **Motorola Moto G45 5G (`fogos`)** on **Linux `5.4.302`**. The rebuilt kernel source code is included in this repository so anyone can inspect, audit, and check the changes directly.
 
 > **Note:** This repository is a **rebuild** and customization of the original source created by **Byben (`@heybyben` / `@wkcwproject`)**, not built from scratch.
@@ -74,5 +71,3 @@ A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)**
 - **Back Up First:** Always back up critical partitions (`boot`, `dtbo`, `vendor_boot`, and important user data) before flashing or testing.
 - **Do With Your Own Risk (*DWYOR*):** Neither the maintainer nor the upstream source creator is responsible for bricked devices, data loss, or system issues resulting from testing or usage.
 - **If You Want to Help Test / Contribute:** Provide clear details (build/commit info, ROM tested, reproduction steps, and `dmesg`/`logcat` logs when reporting issues) so problems can be diagnosed accurately.
-
-</details>
