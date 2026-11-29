@@ -5,7 +5,7 @@
   <img src="assets/moto-g45-5g.png" alt="Motorola Moto G45 5G (fogos)" width="420" />
 </p>
 
-🌐 **Bahasa Indonesia** | **English**
+🌐 [**Bahasa Indonesia**](#-bahasa-indonesia) | [**English**](#-english)
 
 ---
 
