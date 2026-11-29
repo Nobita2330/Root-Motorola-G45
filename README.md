@@ -10,7 +10,7 @@
 
 <div id="id-top"></div>
 
-Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Motorola Moto G45 5G (`fogos`)** pada kernel **Linux `5.4.302`**.
+Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Motorola Moto G45 5G (`fogos`)** pada kernel **Linux `5.4.302`**. *Source code* hasil *rebuild* sudah disertakan di repositori ini agar bisa langsung dilihat, ditelusuri, dan dicek perubahannya.
 
 > **Catatan:** Repositori ini merupakan hasil **rebuild** dan penyesuaian *source* dari **Byben (`@heybyben` / `@wkcwproject`)**, bukan pembuatan *base source* dari nol.
 
@@ -19,6 +19,7 @@ Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Mo
 - **Target Device:** Motorola Moto G45 5G (`fogos`)
 - **Root & Hiding:** SukiSU Nova + SUSFS `v2.4.0` + `CONFIG_TMPFS_XATTR`
 - **Jaringan & Daya:** TCP BBRv3 + FQ scheduler serta dukungan kontrol arus pengisian daya via `sysfs` (`/sys/class/power_supply/usb/input_current_limit`)
+- **Akses Source & Riwayat Cek:** *Source code* berada langsung di repositori ini; perubahan detail dapat diperiksa melalui daftar folder/file atau riwayat **Commits** di GitHub.
 
 ### Status Pengujian & Rilis
 - **ROM Teruji:** Sudah diuji pada rilis `https://t.me/EuthymiaUpdates/83` dan akan diuji juga di ROM lain sambil tetap mempertahankan base kernel `5.4`.
@@ -45,7 +46,7 @@ Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Mo
 <details open>
 <summary><strong>🌐 Bahasa Inggris / English</strong></summary>
 
-A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)** for **Motorola Moto G45 5G (`fogos`)** on **Linux `5.4.302`**.
+A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)** for **Motorola Moto G45 5G (`fogos`)** on **Linux `5.4.302`**. The rebuilt kernel source code is included in this repository so anyone can inspect, audit, and check the changes directly.
 
 > **Note:** This repository is a **rebuild** and customization of the original source created by **Byben (`@heybyben` / `@wkcwproject`)**, not built from scratch.
 
@@ -54,6 +55,7 @@ A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)**
 - **Target Device:** Motorola Moto G45 5G (`fogos`)
 - **Root & Hiding:** SukiSU Nova + SUSFS `v2.4.0` + `CONFIG_TMPFS_XATTR`
 - **Network & Power:** TCP BBRv3 + FQ packet scheduler and charging current control support via `sysfs` (`/sys/class/power_supply/usb/input_current_limit`)
+- **Source & Diff Inspection:** The kernel source tree is included in the repository; inspect changes directly via the file tree or **Commits** history on GitHub.
 
 ### Testing Status & Releases
 - **Tested ROM:** Tested against `https://t.me/EuthymiaUpdates/83` with further testing planned across other ROMs while staying on the `5.4` kernel base.
