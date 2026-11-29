@@ -1,8 +1,7 @@
-# Root-Motorola-G45 (`fogos`) — Kernel Rebuild (Wakacaw Base)
+# Root-Motorola-G45 (Moto G45 5G fogos) — Kernel Rebuild (Wakacaw Base)
 
 <p align="center">
-  <img src="assets/motorola-logo.png" alt="Motorola Logo" width="120" /><br/>
-  <img src="assets/moto-g45-5g.png" alt="Motorola Moto G45 5G (fogos)" width="420" />
+  <img src="assets/nobi-logo.png" alt="NOBI Logo" width="200" />
 </p>
 
 🌐 <a href="#id-top"><strong>Bahasa Indonesia</strong></a> | <a href="#en-section"><strong>Bahasa Inggris</strong></a>
@@ -17,10 +16,7 @@ Repositori *rebuild* kernel berbasis **WakacawProject (`wkcw-dump`)** untuk **Mo
 
 ### Spesifikasi & Detail Dalaman Kernel
 - **Base Source:** WakacawProject (`wkcw-dump`) — Linux `5.4.302`
-- **Referensi Dump Source:**
-  - `https://gitlab.com/wkcw-dump/motorola/fogos/-/tree/user-15-V1UGS35H.75-14-9-3-1-6-b3ca59-release-keys/`
-  - `https://gitlab.com/wkcw-dump/poco/onyx/-/tree/missi-user-17-CP2A.260605.016-17OS4.0.261119.233507133.QCPEGL.S-release-keys/`
-- **Target Device:** Motorola G45 5G (`fogos`)
+- **Target Device:** Motorola Moto G45 5G (`fogos`)
 - **Root & Hiding:** SukiSU Nova + SUSFS `v2.4.0` + `CONFIG_TMPFS_XATTR`
 - **Jaringan & Daya:** TCP BBRv3 + FQ scheduler serta dukungan kontrol arus pengisian daya via `sysfs` (`/sys/class/power_supply/usb/input_current_limit`)
 
@@ -55,10 +51,7 @@ A custom kernel **rebuild** repository based on **WakacawProject (`wkcw-dump`)**
 
 ### Kernel Specifications & Features
 - **Base Source:** WakacawProject (`wkcw-dump`) — Linux `5.4.302`
-- **Reference Dump Sources:**
-  - `https://gitlab.com/wkcw-dump/motorola/fogos/-/tree/user-15-V1UGS35H.75-14-9-3-1-6-b3ca59-release-keys/`
-  - `https://gitlab.com/wkcw-dump/poco/onyx/-/tree/missi-user-17-CP2A.260605.016-17OS4.0.261119.233507133.QCPEGL.S-release-keys/`
-- **Target Device:** Motorola G45 5G (`fogos`)
+- **Target Device:** Motorola Moto G45 5G (`fogos`)
 - **Root & Hiding:** SukiSU Nova + SUSFS `v2.4.0` + `CONFIG_TMPFS_XATTR`
 - **Network & Power:** TCP BBRv3 + FQ packet scheduler and charging current control support via `sysfs` (`/sys/class/power_supply/usb/input_current_limit`)
 
